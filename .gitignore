@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+bluemagpie-tts-output/
+# never commit models, runtimes, voice recordings or speaker vectors (a .pt vector is a personal voiceprint)
+models/
+repo/
+.venv*/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a

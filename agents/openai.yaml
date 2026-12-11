@@ -1,0 +1,5 @@
+interface:
+  display_name: "BlueMagpie-TTS (local)"
+  short_description: "Read lines in Taiwanese Mandarin and clone your voice locally with BlueMagpie-TTS"
+policy:
+  allow_implicit_invocation: true
